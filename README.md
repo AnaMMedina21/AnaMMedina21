@@ -11,6 +11,8 @@ Crossplane at Upbound.
 
 ### What I'm building right now
 - Measuring the context and cost overhead of agent tooling in practice
+- A new home for AnaMMedina.com
+- Building with DevTools, AI and OSS
 
 ### Open source and governance
 
