@@ -74,7 +74,7 @@ Most of my code lives in other people's orgs, so it doesn't show up on this prof
 
 ### 🌎 Elsewhere
 
-[Website](https://anammedina.com) ·
+[Website](http://anammedina.com) ·
 [LinkedIn](https://www.linkedin.com/in/anammedina/) ·
 [Bluesky](https://bsky.app/profile/medina.bsky.social) ·
 [Mastodon](https://hachyderm.io/@anamedina) ·
