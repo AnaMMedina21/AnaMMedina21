@@ -1,16 +1,6 @@
 ## 👋🏼 Ana Margarita Medina
 
-I'm an SRE-turned-advocate who specializes in bridging the gap between high-scale
-Infrastructure and the people building on it. My mission is to build the education layer that
-turns AI from a speed booster into a reliable, production-grade engineering paradigm.
-
-Self-taught engineer, then SRE at Uber running chaos experiments against production
-microservices. Since then I've worked the same adoption problem at three different stages: the
-chaos engineering category at Gremlin, built from zero when Netflix was the only well-known
-practitioner; OpenTelemetry and observability at Lightstep/ServiceNow, where the product and the
-standard already existed and the work was closing the gap between the pitch and where customers
-actually got stuck; and Crossplane at Upbound, an established CNCF project where the work was
-awareness, onboarding and time to first value.
+Ana Margarita Medina is a self-taught engineer and Staff Developer Advocate working at the intersection of AI engineering and production reliability. She has helped hundreds of companies get started with site reliability engineering, chaos engineering, observability, and platform engineering, through Gremlin, Lightstep and ServiceNow, and Upbound, and inside CNCF projects including Kubernetes, OpenTelemetry, and Crossplane. Previously a Site Reliability Engineer at Uber, she served six consecutive cycles on the Kubernetes Release Team, sits on the Kubernetes Code of Conduct Committee, has chaired KubeCon program tracks, and is a two-time CNCF Ambassador with 100+ talks including KubeCon and AWS re:Invent.
 
 ### 🔨 What I'm building right now
 - Measuring the context and cost overhead of agent tooling in practice
