@@ -66,7 +66,7 @@ Most of my code lives in other people's orgs, so it doesn't show up on this prof
 
 [Website](http://anammedina.com) ·
 [LinkedIn](https://www.linkedin.com/in/anammedina/) ·
-[Bluesky](https://bsky.app/profile/medina.bsky.social) ·
+[Bluesky](https://bsky.app/profile/anammedina.com) ·
 [Mastodon](https://hachyderm.io/@anamedina) ·
 [X](https://x.com/ana_m_medina) ·
 [YouTube](https://www.youtube.com/@anamedina) ·
